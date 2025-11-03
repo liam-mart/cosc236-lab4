@@ -1,14 +1,6 @@
 Liam Martin
 300266747
 
-## Class Diagram
-
-![[lab4.drawio.png]]
-
-## Use Case Diagram
-
-![[lab4usecase.png]]
-
 ## Report
 
 In this lab, I designed and implemented a **Library Management System** based on my **Use Case Diagram** and **Class Diagram**. The system demonstrates the key **GRASP design principles**: Information Expert, Creator, Controller, Low Coupling, and High Cohesion.
