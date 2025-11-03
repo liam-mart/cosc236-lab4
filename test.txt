@@ -1,0 +1,41 @@
+        
+
+        System.out.println("\n-- Lookup Use Cases --");
+        librarian.getBook("1984");
+        librarian.lookupMember(library, "Alice");
+
+        System.out.println("\n-- Borrow Book Use Case --");
+        borrow(librarian, "Dune", "Alice");
+        displayAvailable(library);
+
+        System.out.println("\n-- Borrow Extension: Reject Request --");
+        borrow(librarian, "Dune", "Bob");
+
+        System.out.println("\n-- Return Book Use Case --");
+        returnBook(librarian, "Dune", "Alice");
+        displayAvailable(library);
+
+        System.out.println("\n-- Borrow After Return --");
+        borrow(librarian, "Dune", "Bob");
+        displayAvailable(library);
+
+        System.out.println("\n-- Display Borrowed Books --");
+        displayBorrowed(alice);
+        displayBorrowed(bob);
+
+        System.out.println("\n-- Remove Book Use Case --");
+        library.removeBook("Moby Dick");
+        System.out.println("Removed \"Moby Dick\" from catalog.");
+        displayCatalog(library);
+
+        System.out.println("\n-- Remove Member Use Case --");
+        library.getMembers().removeIf(member -> member.getName().equalsIgnoreCase("Bob"));
+        System.out.println("Removed member Bob.");
+        displayMembers(library);
+
+        System.out.println("\n-- Final Lookups --");
+        lookupBook(library, "Dune");
+        lookupMember(library, "Bob");
+
+        System.out.println("\n=== Demo Complete ===");
+    }
